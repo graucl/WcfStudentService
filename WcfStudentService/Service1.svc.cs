@@ -1,5 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Runtime.Serialization;
 using System.ServiceModel;
@@ -12,22 +14,22 @@ namespace WcfStudentService
     // NOTE: para iniciar el Cliente de prueba WCF para probar este servicio, seleccione Service1.svc o Service1.svc.cs en el Explorador de soluciones e inicie la depuración.
     public class Service1 : IService1
     {
-        public string GetData(int value)
-        {
-            return string.Format("You entered: {0}", value);
-        }
+        public static string _connectionString = ConfigurationManager.ConnectionStrings["connectionString"].ConnectionString;
 
-        public CompositeType GetDataUsingDataContract(CompositeType composite)
+        public int AddStudent(CompositeType composite)
         {
-            if (composite == null)
+            var result = -1;
+            var queryString = string.Format("INSERT INTO Students VALUES ({0}, '{1}', '{2}', '{3}', {4})", 
+                                            composite.StudentId, composite.Name, composite.Surname, composite.Birthday.ToString("yyyy-MM-dd"), composite.Age);
+            using (SqlConnection connection = new SqlConnection(
+               _connectionString))
             {
-                throw new ArgumentNullException("composite");
+                SqlCommand command = new SqlCommand(queryString, connection);
+                command.Connection.Open();
+                result = command.ExecuteNonQuery();
             }
-            if (composite.BoolValue)
-            {
-                composite.StringValue += "Suffix";
-            }
-            return composite;
+
+            return result;
         }
     }
 }
