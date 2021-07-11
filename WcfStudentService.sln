@@ -5,6 +5,11 @@ VisualStudioVersion = 16.0.31424.327
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WcfStudentService", "WcfStudentService\WcfStudentService.csproj", "{A270B86B-5692-405F-8FD4-72FD0B8403CF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentServiceClient", "StudentServiceClient\StudentServiceClient.csproj", "{6F6EB451-95F4-4073-A543-92D3C2C09B07}"
+	ProjectSection(ProjectDependencies) = postProject
+		{A270B86B-5692-405F-8FD4-72FD0B8403CF} = {A270B86B-5692-405F-8FD4-72FD0B8403CF}
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +20,10 @@ Global
 		{A270B86B-5692-405F-8FD4-72FD0B8403CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A270B86B-5692-405F-8FD4-72FD0B8403CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A270B86B-5692-405F-8FD4-72FD0B8403CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
