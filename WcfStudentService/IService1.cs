@@ -12,12 +12,8 @@ namespace WcfStudentService
     [ServiceContract]
     public interface IService1
     {
-
         [OperationContract]
-        string GetData(int value);
-
-        [OperationContract]
-        CompositeType GetDataUsingDataContract(CompositeType composite);
+        int AddStudent(CompositeType composite);
 
         // TODO: agregue aquí sus operaciones de servicio
     }
@@ -27,21 +23,45 @@ namespace WcfStudentService
     [DataContract]
     public class CompositeType
     {
-        bool boolValue = true;
-        string stringValue = "Hello ";
+        int studentId = -1;
+        string name = string.Empty;
+        string surname = string.Empty;
+        DateTime birthday = new DateTime();
+        int age = 0;
 
         [DataMember]
-        public bool BoolValue
+        public int StudentId
         {
-            get { return boolValue; }
-            set { boolValue = value; }
+            get { return studentId; }
+            set { studentId = value; }
         }
 
         [DataMember]
-        public string StringValue
+        public string Name
         {
-            get { return stringValue; }
-            set { stringValue = value; }
+            get { return name; }
+            set { name = value; }
+        }
+
+        [DataMember]
+        public string Surname
+        {
+            get { return surname; }
+            set { surname = value; }
+        }
+
+        [DataMember]
+        public DateTime Birthday
+        {
+            get { return birthday; }
+            set { birthday = value; }
+        }
+
+        [DataMember]
+        public int Age
+        {
+            get { return age; }
+            set { age = value; }
         }
     }
 }
