@@ -1,1 +1,1 @@
-﻿<%@ ServiceHost Language="C#" Debug="true" Service="WcfStudentService.Business.Logic.StudentService" CodeBehind="StudentService.svc.cs" %>
+﻿<%@ ServiceHost Language="C#" Debug="true"Service="WcfStudentService.Business.Logic.IStudentService, WcfStudentService.Business.Logic"Factory="Autofac.Integration.Wcf.AutofacServiceHostFactory, Autofac.Integration.Wcf" CodeBehind="StudentService.svc.cs" %>
