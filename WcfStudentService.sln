@@ -3,12 +3,21 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 16
 VisualStudioVersion = 16.0.31424.327
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WcfStudentService", "WcfStudentService\WcfStudentService.csproj", "{A270B86B-5692-405F-8FD4-72FD0B8403CF}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1 - Presentation Tier", "1 - Presentation Tier", "{9AF26B5F-F779-4473-AF90-2B3AD5F0408A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentServiceClient", "StudentServiceClient\StudentServiceClient.csproj", "{6F6EB451-95F4-4073-A543-92D3C2C09B07}"
-	ProjectSection(ProjectDependencies) = postProject
-		{A270B86B-5692-405F-8FD4-72FD0B8403CF} = {A270B86B-5692-405F-8FD4-72FD0B8403CF}
-	EndProjectSection
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2 - Business Tier", "2 - Business Tier", "{CAC517EC-6756-4D85-8CC5-60C3AE93A057}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WcfStudentService.Presentation.WinSite", "WcfStudentService.Presentation.WinSite\WcfStudentService.Presentation.WinSite.csproj", "{CF177EF7-DA9D-471B-A2AD-FE5059AE1943}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WcfStudentService.Business.Logic", "WcfStudentService.Business.Logic\WcfStudentService.Business.Logic.csproj", "{477B82A2-E968-43E8-9F8E-AC59C443CFF5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3 - Data Access Tier", "3 - Data Access Tier", "{7DDA7091-BEAE-440F-B034-8B1BBE3596C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WcfStudentService.Infrastructure.Repositories", "WcfStudentService.Infrastructure.Repositories\WcfStudentService.Infrastructure.Repositories.csproj", "{A342D5B3-C022-483E-B14C-44F25E70D260}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4 - Common Tier", "4 - Common Tier", "{4D63E4B4-9B37-40A7-8928-34A275092BC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WcfStudentService.Common.Models", "WcfStudentService.Common.Models\WcfStudentService.Common.Models.csproj", "{01135016-769A-4BCF-9206-6CC68B0607D8}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -16,17 +25,31 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{A270B86B-5692-405F-8FD4-72FD0B8403CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{A270B86B-5692-405F-8FD4-72FD0B8403CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{A270B86B-5692-405F-8FD4-72FD0B8403CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{A270B86B-5692-405F-8FD4-72FD0B8403CF}.Release|Any CPU.Build.0 = Release|Any CPU
-		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{6F6EB451-95F4-4073-A543-92D3C2C09B07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF177EF7-DA9D-471B-A2AD-FE5059AE1943}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF177EF7-DA9D-471B-A2AD-FE5059AE1943}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF177EF7-DA9D-471B-A2AD-FE5059AE1943}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF177EF7-DA9D-471B-A2AD-FE5059AE1943}.Release|Any CPU.Build.0 = Release|Any CPU
+		{477B82A2-E968-43E8-9F8E-AC59C443CFF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{477B82A2-E968-43E8-9F8E-AC59C443CFF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{477B82A2-E968-43E8-9F8E-AC59C443CFF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{477B82A2-E968-43E8-9F8E-AC59C443CFF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A342D5B3-C022-483E-B14C-44F25E70D260}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A342D5B3-C022-483E-B14C-44F25E70D260}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A342D5B3-C022-483E-B14C-44F25E70D260}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A342D5B3-C022-483E-B14C-44F25E70D260}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01135016-769A-4BCF-9206-6CC68B0607D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01135016-769A-4BCF-9206-6CC68B0607D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01135016-769A-4BCF-9206-6CC68B0607D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01135016-769A-4BCF-9206-6CC68B0607D8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CF177EF7-DA9D-471B-A2AD-FE5059AE1943} = {9AF26B5F-F779-4473-AF90-2B3AD5F0408A}
+		{477B82A2-E968-43E8-9F8E-AC59C443CFF5} = {CAC517EC-6756-4D85-8CC5-60C3AE93A057}
+		{A342D5B3-C022-483E-B14C-44F25E70D260} = {7DDA7091-BEAE-440F-B034-8B1BBE3596C3}
+		{01135016-769A-4BCF-9206-6CC68B0607D8} = {4D63E4B4-9B37-40A7-8928-34A275092BC9}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6491D178-92BC-4135-A9CD-7FECFBDA0CF3}
