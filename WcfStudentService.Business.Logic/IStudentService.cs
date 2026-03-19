@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Runtime.Serialization;
 using System.ServiceModel;
+using System.ServiceModel.Web;
 using WcfStudentService.Common.Models;
 
 namespace WcfStudentService.Business.Logic
@@ -10,6 +11,10 @@ namespace WcfStudentService.Business.Logic
     public interface IStudentService
     {
         [OperationContract]
+        [WebInvoke(
+            Method = "POST",
+            UriTemplate = "Student",
+            ResponseFormat = WebMessageFormat.Json)]
         int AddStudent(Student student);
 
         [OperationContract]
